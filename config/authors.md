@@ -29,7 +29,6 @@ Viktor Jirsa
 Aaron Kucyi
 Diego Vidaurre
 Olaf Sporns
-Josh Faskowitz
 Ben Fulcher
 Andrea Luppi
 Guillaume Dumas
@@ -37,5 +36,5 @@ Dimitri Van De Ville
 Enrico Amico
 Manish Saggar
 Nadine Dijkstra
-Uffe Schjødt
+Uffe Schjoedt
 Neil Van Leeuwen
