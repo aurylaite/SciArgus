@@ -109,7 +109,7 @@ def score_papers(
     for batch_start in range(0, len(papers), SCORING_BATCH_SIZE):
         batch = papers[batch_start : batch_start + SCORING_BATCH_SIZE]
         papers_block = "\n".join(
-            f'{i + 1}. "{p.title}" — {(p.abstract or "No abstract available")[:200]}'
+            f'{i + 1}. "{p.title}" — {(p.abstract or "No abstract available")[:1500]}'
             for i, p in enumerate(batch)
         )
 
