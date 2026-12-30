@@ -26,4 +26,4 @@ How culture and the human brain shape each other: how cultural practices, artefa
 Philosophical work on explanation, mechanism, representation, reduction, emergence and levels in neuroscience and cognitive science. Includes philosophy of mind and phenomenology when they engage with empirical research.
 
 #"multiscale brain" OR "cross-scale" OR "levels of organization"
-Theory, modelling and data that connect levels of organization, from cells and circuits to whole-brain networks, bodies, behaviour and social groups. Includes emergence, coordination dynamics, circular causality and debates about reduction and explanation across scales.
+Theory and models that explicitly connect levels: how circuits, whole-brain networks, bodies, experience and culture shape one another. Includes emergence, circular causality and coordination dynamics. The paper must link at least two levels to cognition, experience or behaviour. 
