@@ -1,42 +1,40 @@
-Robert Heilmayr
-Zhe Zhu
-Sherrie Wang
-Konstantin Klemmer
-Sophus zu Ermgassen
-Jonathan Proctor
-Charlotte Pelletier
-Andrew Balmford
-Luke Sanford
-Lily Xu
-Julia P G Jones
-Marc Rußwurm
-Esther Rolf
-Laura Dee
-Oisin Mac Aodha
-Sara Beery
-Maxim Neumann
-Drew Purves
-James Oakleaf
-Maria Voigt
-Christina Kennedy
-David Theobald
-Jasper Slingsby
-Adam M Wilson
-Sally Archibald
-Zander Venter
-Jorge G. Álvarez-Romero
-Tim Boucher
-Fernanda Thiesen Brum
-Hugh Possingham
-Joe Kiesecker
-Nick Wolff
-Luke Parsons
-James Erbaugh
-Peter Ellis
-Priya Shyamsundar
-Phillip Loering
-Brian Pentz
-Katherine Hayhoe
-Nichole Barger
-John Poulsen
-Geethen Singh
+Mazviita Chirimuuta
+Luiz Pessoa
+Tom Froese
+Cecilia Heyes
+Laurence Kirmayer
+Giovanna Colombetti
+Thomas Fuchs
+Xabier E. Barandiaran
+Julian Kiverstein
+Lambros Malafouris
+Russell Poldrack
+Michael W. Cole
+Julian Kiverstein
+Anthony Chemero
+Danielle Bassett
+Miguel Aguilera
+Ezequiel A. Di Paolo
+Luis H. Favela
+Georg Northoff
+Antoine Lutz 
+Catherine Tallon-Baudry
+Manos Tsakiris
+Lisa Feldman Barrett
+Karenleigh A. Overmann
+Dietrich Stout
+Joseph Henrich
+Andy Clark
+William Bechtel
+Paul Cisek
+Viktor Jirsa
+Aaron Kucyi
+Diego Vidaurre
+Olaf Sporns
+Josh Faskowitz
+Ben Fulcher
+Andrea Luppi
+Guillaume Dumas
+Dimitri Van De Ville
+Enrico Amico
+Manish Saggar
