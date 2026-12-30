@@ -1,26 +1,29 @@
-#Machine Learning and AI
-Research on the use of machine learning and AI to advance the measurement and monitoring of biodiversity and conservation efforts. This includes the development of new foundation models across modalities (such as text, remote sensing, and images) with conservation applications, as well as novel benchmarks that measure AI capabilities in this field. Additionally, we welcome thought leadership and perspectives on the promises and perils of integrating AI into conservation practices.
+#Enactive cognition
+Enactivist and 4E accounts of mind: sense-making, participatory sense-making, autonomy, autopoiesis, agency, intersubjectivity and structural coupling. Especially interested in work that connects enactivism to empirical findings, in particular in neuroscience.
 
-#Causal Impact Estimation
-Impact evaluations of conservation interventions and their resulting biodiversity outcomes. Submissions should encompass both methodological developments and practical applications, with a particular interest in spatial impact evaluation and the use of causal machine learning (ML).
+#Neurophenomenology
+Research combining first-person reports with neural or physiological data, including micro-phenomenology, contemplative practice, altered states and selfhood. Methods papers are welcome.
 
-#Biodiversity Monitoring
-Research on in situ biodiversity monitoring utilizing technologies such as acoustics, environmental DNA (eDNA), and camera traps. There is a specific focus on multi-modal approaches used simultaneously to quantify integrated biodiversity patterns at large spatial scales.
+#Embodied brain
+Neuroscience treating the brain as part of a body and environment: interoception, sensorimotor coupling, affordances, sense of agency and active inference. Exclude purely clinical or technical studies with no wider implications for cognition.
 
-#Remote Sensing of Biodiversity
-Research into the application of remote sensing for the quantification of biodiversity and ecosystems at both local and global scales. This encompasses all sensor technologies—including drones, airborne and satellite LiDAR, radar, and optical sensors (particularly hyperspectral). Topics should cover the development of new sensor technologies, the creation of novel algorithms for ecosystem monitoring, and advancements in leveraging existing sensors to derive critical biodiversity information.
+#Cultural neuroscience
+How cultural practices and environments shape brain, perception and cognition. Includes neuroanthropology, enculturation, plasticity, ethnographic studies of embodied practice and ritual, and critiques of WEIRD sampling.
 
-#Conservation Science
-Thought leadership and perspectives on the current state of conservation science, including evaluations of what is and is not working in global implementation and policy. This section welcomes reflections on the directions taken by conservation actors (governments, NGOs, and private entities), analyses of past successes and failures, and strategic visions for the future of the field.
+#"material engagement" OR "cognitive archaeology"
+How artefacts and material practices shape and partly constitute cognition. Especially interested in cognitive archaeology linking material innovation to the evolution of the human brain and mind.
 
-#Biodiversity Markets
-Research discussing the development and application of biodiversity markets, including offsets, biodiversity credits, voluntary markets, and compliance markets. We seek critiques of how these markets are evolving, perspectives on the prerequisites for well-functioning markets, and reviews of both existing markets and the structural conditions required for their success.
+#Cultural evolution
+How culture is transmitted, accumulates and coevolves with cognition and the brain. Includes social learning, cultural niche construction and gene-culture coevolution. Score purely mathematical models and general health or demography papers low.
 
-#Ecological Condition
-Papers discussing the concept of ecological condition and its quantification. This includes the introduction of new datasets, critical analyses of existing data, and applications of these datasets to novel questions at global or local scales (provided local datasets are used to generate new, scalable frameworks or approaches). We also welcome discussions on how ecological condition is operationalized and how it feeds into global agreements, such as the Global Biodiversity Framework, or efforts to quantify and commoditize biodiversity.
+#Philosophy of neuroscience
+Philosophical work on explanation, mechanism, representation, reduction, causation and levels in neuroscience and cognitive science. Includes philosophy of mind and phenomenology when they engage with empirical research.
 
-#Global Biodiversity Data
-Papers that analyze global biodiversity datasets to generate new insights into macro-ecological patterns and processes. This section also includes research detailing the development of new global biodiversity datasets or novel biodiversity indicators.
+#Dynamic functional connectivity
+Time-varying brain network organization: brain states, metastability, transitions and whole-brain dynamical models. Prefer work linking dynamics to experience, behaviour, bodily signals or social context, or testing whether the dynamics are real rather than artefacts. Score routine clinical classification studies low.
 
-#Savanna and Grassland Ecology
-Papers contributing significant information to our fundamental understanding of savanna and grassland ecology, including their critical role in the broader Earth system. Submissions should highlight the unique functioning of these ecosystems and how they are influenced by natural and anthropogenic disturbances, such as fire and herbivory.
+#Individualized brain mapping
+Precision, person-specific mapping of brain organization, including dense sampling, individual parcellation, hyperalignment and connectome fingerprinting. Especially interested in what group averages hide, and how individual differences relate to experience, development, skill or culture.
+
+#Multiscale brain
+Theory, modelling and data that connect levels of organization, from cells and circuits to whole-brain networks, bodies, behaviour and social groups. Includes emergence, coordination dynamics, circular causality and debates about reduction and explanation across scales.
