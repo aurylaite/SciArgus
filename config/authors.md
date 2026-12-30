@@ -36,3 +36,6 @@ Guillaume Dumas
 Dimitri Van De Ville
 Enrico Amico
 Manish Saggar
+Nadine Dijkstra
+Uffe Schjødt
+Neil Van Leeuwen
