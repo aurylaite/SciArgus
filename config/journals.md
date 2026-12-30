@@ -44,8 +44,8 @@ Communications Psychology
 Social Neuroscience
 Developmental Cognitive Neuroscience
 Cortex
-Progress in Neurobiology
-Brain Structure and Function
+Biological Psychiatry
+Biological Psychiatry: Cognitive Neuroscience and Neuroimaging
 Biosystems
 Synthese
 Biology & Philosophy
