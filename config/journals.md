@@ -47,7 +47,6 @@ Cortex
 Progress in Neurobiology
 Brain Structure and Function
 Biosystems
-Entropy
 Synthese
 Biology & Philosophy
 Philosophical Psychology
