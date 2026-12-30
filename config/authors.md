@@ -10,14 +10,12 @@ Julian Kiverstein
 Lambros Malafouris
 Russell Poldrack
 Michael W. Cole
-Julian Kiverstein
 Anthony Chemero
 Danielle Bassett
-Miguel Aguilera
-Ezequiel A. Di Paolo
+Ezequiel Di Paolo
 Luis H. Favela
 Georg Northoff
-Antoine Lutz 
+Antoine Lutz
 Catherine Tallon-Baudry
 Manos Tsakiris
 Lisa Feldman Barrett
