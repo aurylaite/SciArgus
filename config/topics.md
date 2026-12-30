@@ -19,11 +19,11 @@ Enactivist, 4E and embodied accounts of mind: sense-making, agency, affordances 
 #Neurophenomenology
 Research combining first-person reports with neural or physiological data, including micro-phenomenology, contemplative practice, altered states and selfhood. Methods papers are welcome.
 
-#"cultural evolution" OR "material engagement" OR "cognitive archaeology"
+#"cultural neuroscience" OR "cultural evolution" OR "material engagement" OR "cognitive archaeology"
 How culture, material practices, cognition and the brain coevolve. Includes the origins of symbolism, art, ritual and imagination, social learning, gene-culture coevolution, and the spread of beliefs and stories. Score purely mathematical models and general health or demography papers low.
 
 #Philosophy of neuroscience
 Philosophical work on explanation, mechanism, representation, reduction, emergence and levels in neuroscience and cognitive science. Includes philosophy of mind and phenomenology when they engage with empirical research.
 
-#Multiscale brain
+#"multiscale brain" OR "cross-scale" OR "levels of organization"
 Theory, modelling and data that connect levels of organization, from cells and circuits to whole-brain networks, bodies, behaviour and social groups. Includes emergence, coordination dynamics, circular causality and debates about reduction and explanation across scales.
