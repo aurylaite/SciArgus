@@ -13,14 +13,13 @@ The brain as a dynamical system: attractors, metastability, criticality, phase t
 #(psychiatric OR psychopathology OR "mental disorder") AND ("brain dynamics" OR "whole-brain" OR connectome)
 Psychiatric conditions of any kind understood as changes in whole-brain organization and dynamics rather than faults in single regions. Includes mood, psychotic, anxiety, obsessive-compulsive, trauma-related, dissociative and neurodevelopmental conditions. Especially transdiagnostic, computational and phenomenological approaches, and work on altered self, affect and belief. Score drug trials, genetic studies and routine diagnostic classification low.
 
-#enactive OR "embodied cognition"
-Enactivist, 4E and embodied accounts of mind: sense-making, agency, affordances and active inference. Especially how they explain imagination, abstraction and thinking about absent things.
+#Enactivist and 4E accounts of mind: sense-making, autonomy, autopoiesis, agency and structural coupling. Especially interested in work that connects enactivism to empirical findings, in particular in neuroscience. 
 
 #Neurophenomenology
 Research combining first-person reports with neural or physiological data, including micro-phenomenology, contemplative practice, altered states and selfhood. Methods papers are welcome.
 
 #"cultural neuroscience" OR "cultural evolution" OR "material engagement" OR "cognitive archaeology"
-How culture and the human brain shape each other: how cultural practices, artefacts and social learning change perception, thought and neural organization, and how evolved brains make culture possible. Especially the cognitive and neural origins of symbolism, art, ritual, imagination and shared beliefs. Score highly when a paper explains culture through mind or brain, or mind or brain through culture. Score low when it only describes cultural change, artefacts, populations or mathematical models without a link to cognition.
+How culture and the human brain shape each other: how cultural practices, artefacts and social learning change perception, thought and neural organization, and how evolved brains make culture possible. Especially the cognitive and neural origins of symbolism, art, ritual, imagination and shared beliefs. The paper must explain something about mind, brain or cognitive evolution. Score 0 for papers on school curricula, teaching, sport, heritage, cultural identity or policy, and low for purely mathematical models.
 
 #Philosophy of neuroscience
 Philosophical work on explanation, mechanism, representation, reduction, emergence and levels in neuroscience and cognitive science. Includes philosophy of mind and phenomenology when they engage with empirical research.
